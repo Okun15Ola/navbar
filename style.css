@@ -1,0 +1,32 @@
+.BigContainer{
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    justify-content: center;
+    background-color: purple;
+    color: white;
+}
+
+.container2{
+  display: flex;
+  gap: 1.5rem;
+}
+
+li{
+    list-style: none;
+}
+
+.button1{
+  border: none;
+  background-color: black;
+  color: white;
+  padding: 8px;
+  border-radius: 5px;
+}
+.button2{
+  border: none;
+  padding: 8px;
+  background-color: black;
+  color: white;
+  border-radius: 5px;
+}
